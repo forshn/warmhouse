@@ -1,14 +1,6 @@
-x`# Project_template
-
-Это шаблон для решения проектной работы. Структура этого файла повторяет структуру заданий. Заполняйте его по мере работы над решением.
+# Project_template
 
 # Задание 1. Анализ и планирование
-
-<aside>
-
-Чтобы составить документ с описанием текущей архитектуры приложения, можно часть информации взять из описания компании и условия задания. Это нормально.
-
-</aside>
 
 ### 1. Описание функциональности монолитного приложения
 
@@ -101,10 +93,14 @@ x`# Project_template
 
 ### 2. Документация API
 
-Здесь приложите ссылки на документацию API для микросервисов, которые вы спроектировали в первой части проектной работы. Для документирования используйте Swagger/OpenAPI или AsyncAPI.
+Api (делал оч. примерно, т.к. вообще не уверен что в правильно спроектировал микросервисы).
+Межсервисное взаимодействие тут в доке не описывал. Только внешние эндпоинты.
 
+[Task-service](https://github.com/forshn/diagram/blob/main/task-service.openapi.yaml)
+[Scenario-service](https://github.com/forshn/diagram/blob/main/scenario-service.openapi.yaml)
+[Sensor-service](https://github.com/forshn/diagram/blob/main/sensor-service.openapi.yaml)
 # Задание 5. Работа с docker и docker-compose
-
+В докер-композ текущего сервиса добавил базу и temperature-api сервис
 ***
 [Temperature-api](https://github.com/forshn/temperature-api)
 ***
