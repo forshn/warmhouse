@@ -20,7 +20,7 @@ services:
 
   temperature-api:
     build:
-      context: ../temperature-api
+      context: https://github.com/forshn/temperature-api.git
       dockerfile: Dockerfile
     container_name: temperature-api
     environment:
